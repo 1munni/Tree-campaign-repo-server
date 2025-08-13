@@ -86,9 +86,7 @@ app.get('/events/:id', async(req,res)=>{
   const result=await eventsCollection.findOne(query);
         res.send(result);
 })
-
-
-
+//  events post api
 app.post('/events', async (req, res) => {
   let eventsData = req.body;
 
